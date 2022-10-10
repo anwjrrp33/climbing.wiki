@@ -45,7 +45,7 @@ export const Card = ({ cragInfo }) => {
 };
 ```
 
-* 그리고 **navigate로 보낸 데이터를 사용**하기 위해서는 **useLocation**으로 데이터를 꺼내야 합니다.
+* 그리고 **navigate로 보낸 데이터를 사용**하기 위해서는 **useLocation**을 사용합니다.
 
 ```
 const CragDetail = () => {
